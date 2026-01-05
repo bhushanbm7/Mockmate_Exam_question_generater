@@ -1,0 +1,27 @@
+# Environment variables (CRITICAL)
+.env
+
+# Virtual environments
+venv/
+tryenv/
+__pycache__/
+*.pyc
+
+# Node / Frontend (if React/Vite/Next etc.)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python packaging
+*.egg-info/
